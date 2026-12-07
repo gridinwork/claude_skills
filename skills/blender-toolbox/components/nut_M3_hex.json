@@ -1,0 +1,18 @@
+{
+ "id": "nut_M3_hex",
+ "category": "nut",
+ "name": "Гайка M3 шестигранная, 5,5 под ключ, толщина 2,4",
+ "dims": {
+  "thread": "M3",
+  "af": 5.5,
+  "thickness": 2.4
+ },
+ "stl": "models/nut_M3_hex.stl",
+ "stock": "в наличии",
+ "qty": null,
+ "source": "стандарт",
+ "note": "для карманов/впаивания в пластик",
+ "use": {
+  "hole": "nut_pocket"
+ }
+}

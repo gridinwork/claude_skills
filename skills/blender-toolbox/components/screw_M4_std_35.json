@@ -1,0 +1,21 @@
+{
+ "id": "screw_M4_std_35",
+ "category": "screw",
+ "name": "Винт M4×35 (прежние модели; шестигранное углубление DIN 912)",
+ "dims": {
+  "d": 4.0,
+  "thread_len": 35.0,
+  "total_len": 35.0,
+  "head": "socket",
+  "head_d": 6.0,
+  "head_h": 4.0
+ },
+ "stl": "models/screw_M4x35.stl",
+ "stock": "нет в наличии",
+ "qty": null,
+ "source": "стандарт",
+ "note": "НЕ из набора владельца: заменить на винт из набора (см. suggest_screw)",
+ "use": {
+  "hole": "cbore"
+ }
+}

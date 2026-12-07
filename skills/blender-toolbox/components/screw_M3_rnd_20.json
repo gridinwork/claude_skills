@@ -1,0 +1,22 @@
+{
+ "id": "screw_M3_rnd_20",
+ "category": "screw",
+ "name": "Винт M3 круглая головка, длина 20 мм",
+ "dims": {
+  "d": 3.0,
+  "thread_len": 20,
+  "total_len": 22.0,
+  "head": "round",
+  "head_d": 6.0,
+  "head_h": 2.0,
+  "drive": "PH"
+ },
+ "stl": "models/screw_M3x20_rnd.stl",
+ "stock": "в наличии",
+ "qty": null,
+ "source": "замер владельца",
+ "note": "",
+ "use": {
+  "hole": "cbore"
+ }
+}

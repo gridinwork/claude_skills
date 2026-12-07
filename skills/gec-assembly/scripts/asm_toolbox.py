@@ -210,3 +210,10 @@ def bom(objects=None):
         elif kind == "insert": cnt["вставка M%d" % d] += 1; (not_set.update(["вставка M%d" % d]) if d != 3 else None)
         elif kind == "nut": cnt["гайка M%d" % d] += 1; (not_set.update(["гайка M%d" % d]) if d != 3 else None)
     return dict(counts=dict(cnt), not_in_set=dict(not_set))
+
+# ---------------------------------------------------------------- общий каталог: навык blender-toolbox (если установлен)
+_BT = os.path.join(os.path.expanduser("~"), ".claude", "skills", "blender-toolbox", "scripts")
+if os.path.exists(os.path.join(_BT, "toolbox.py")):
+    import sys
+    if _BT not in sys.path: sys.path.append(_BT)
+    from toolbox import load, items, get, set_stock, register, hole_for, suggest_screw, read_stl, add, place_in_hole, bom

@@ -1,0 +1,21 @@
+{
+ "id": "screw_M3_std_8",
+ "category": "screw",
+ "name": "Винт M3×8 (прежние модели; шестигранное углубление DIN 912)",
+ "dims": {
+  "d": 3.0,
+  "thread_len": 8.0,
+  "total_len": 8.0,
+  "head": "socket",
+  "head_d": 4.5,
+  "head_h": 3.0
+ },
+ "stl": "models/screw_M3x8.stl",
+ "stock": "нет в наличии",
+ "qty": null,
+ "source": "стандарт",
+ "note": "НЕ из набора владельца: заменить на винт из набора (см. suggest_screw)",
+ "use": {
+  "hole": "cbore"
+ }
+}

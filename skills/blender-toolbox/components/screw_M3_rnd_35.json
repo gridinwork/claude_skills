@@ -1,0 +1,22 @@
+{
+ "id": "screw_M3_rnd_35",
+ "category": "screw",
+ "name": "Винт M3 круглая головка, длина 35 мм",
+ "dims": {
+  "d": 3.0,
+  "thread_len": 35,
+  "total_len": 37.0,
+  "head": "round",
+  "head_d": 6.0,
+  "head_h": 2.0,
+  "drive": "PH"
+ },
+ "stl": "models/screw_M3x35_rnd.stl",
+ "stock": "в наличии",
+ "qty": null,
+ "source": "замер владельца",
+ "note": "",
+ "use": {
+  "hole": "cbore"
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "id": "servo_MG90S",
+ "category": "servo",
+ "name": "Серво MG90S с обратной связью",
+ "dims": {
+  "w": 22.8,
+  "tab_w": 32.5
+ },
+ "stl": "models/ee_servo_MG90_feedback.stl",
+ "stock": "в наличии",
+ "qty": null,
+ "source": "оценка",
+ "note": "захват",
+ "use": {}
+}

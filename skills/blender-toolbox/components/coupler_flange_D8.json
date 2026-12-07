@@ -1,0 +1,21 @@
+{
+ "id": "coupler_flange_D8",
+ "category": "coupler",
+ "name": "Муфта фланцевая Ø8",
+ "dims": {
+  "flange_d": 32.0,
+  "flange_t": 3.0,
+  "hub_d": 16.0,
+  "hub_h": 10.0,
+  "bore": 8.0,
+  "note": "замер владельца; в модели прежние значения"
+ },
+ "stl": "models/coupler_flange_D8.stl",
+ "stock": "в наличии",
+ "qty": null,
+ "source": "замер владельца",
+ "note": "реальные размеры владелец обещал уточнить фото",
+ "use": {
+  "pocket": "coupler"
+ }
+}

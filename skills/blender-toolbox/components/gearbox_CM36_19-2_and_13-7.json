@@ -1,0 +1,23 @@
+{
+ "id": "gearbox_CM36_19-2_and_13-7",
+ "category": "gearbox",
+ "name": "Редуктор CM36 19,2:1 / 13,7:1",
+ "dims": {
+  "flange": 41.9,
+  "flange_thk": 3.9,
+  "ring_d": 35.9,
+  "boss_d": 21.8,
+  "shaft_d": 7.9,
+  "out_holes": "4×M3 на 20×20 (замер владельца)",
+  "body_d": 36.0,
+  "mass_kg": 0.25
+ },
+ "stl": "models/gearbox_CM36_19-2_and_13-7.stl",
+ "stock": "в наличии",
+ "qty": null,
+ "source": "замер владельца",
+ "note": "2 шт. 19,2:1 (J2, J3); для J6 вероятно 13,7:1",
+ "use": {
+  "pocket": "gearbox"
+ }
+}

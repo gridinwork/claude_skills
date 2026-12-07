@@ -1,0 +1,22 @@
+{
+ "id": "screw_M3_csk_6",
+ "category": "screw",
+ "name": "Винт M3 потай 90°, резьба 6 мм",
+ "dims": {
+  "d": 3.0,
+  "thread_len": 6,
+  "total_len": 7.5,
+  "head": "csk90",
+  "head_d": 6.0,
+  "head_h": 1.5,
+  "drive": "PH"
+ },
+ "stl": "models/screw_M3x6_csk.stl",
+ "stock": "в наличии",
+ "qty": null,
+ "source": "замер владельца",
+ "note": "потайная головка заподлицо",
+ "use": {
+  "hole": "csk"
+ }
+}

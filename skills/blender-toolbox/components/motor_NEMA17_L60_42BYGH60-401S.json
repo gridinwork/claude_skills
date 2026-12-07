@@ -1,0 +1,25 @@
+{
+ "id": "motor_NEMA17_L60_42BYGH60-401S",
+ "category": "motor",
+ "name": "NEMA17 L60 (42BYGH60-401S), J1/J2",
+ "dims": {
+  "body": 42.3,
+  "length": 60.0,
+  "chamfer": 3.0,
+  "pilot_d": 22.0,
+  "pilot_h": 2.0,
+  "shaft_d": 5.0,
+  "shaft_len": 24.0,
+  "holes": "4×M3 на 31×31",
+  "hole_depth": 4.5,
+  "mass_kg": 0.45
+ },
+ "stl": "models/motor_NEMA17_L60_42BYGH60-401S.stl",
+ "stock": "не подтверждено",
+ "qty": null,
+ "source": "чертёж продавца",
+ "note": "по списку закупки: 2 шт. нужно купить",
+ "use": {
+  "pocket": "motor"
+ }
+}

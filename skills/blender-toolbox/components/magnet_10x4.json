@@ -1,0 +1,15 @@
+{
+ "id": "magnet_10x4",
+ "category": "other",
+ "name": "Магнит Ø10×4 (ТИ-64)",
+ "dims": {
+  "d": 10.0,
+  "h": 4.0
+ },
+ "stl": null,
+ "stock": "не подтверждено",
+ "qty": null,
+ "source": "оценка",
+ "note": "",
+ "use": {}
+}

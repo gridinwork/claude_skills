@@ -1,0 +1,18 @@
+{
+ "id": "bearing_NSK_HR32906J_30x47x12",
+ "category": "bearing",
+ "name": "Подшипник NSK HR32906J 30x47x12",
+ "dims": {
+  "od": 47.0,
+  "id": 30.0,
+  "width": 12.0
+ },
+ "stl": "models/bearing_NSK_HR32906J_30x47x12.stl",
+ "stock": "в наличии",
+ "qty": null,
+ "source": "стандарт",
+ "note": "",
+ "use": {
+  "seat": "bearing"
+ }
+}

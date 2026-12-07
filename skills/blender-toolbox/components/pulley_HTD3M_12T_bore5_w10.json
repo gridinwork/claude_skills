@@ -1,0 +1,18 @@
+{
+ "id": "pulley_HTD3M_12T_bore5_w10",
+ "category": "pulley",
+ "name": "Шкив HTD3M 12T, отверстие Ø5, ремень до 10 мм",
+ "dims": {
+  "teeth": 12,
+  "bore": 5.0,
+  "belt_w": 10.0,
+  "pitch": 3.0,
+  "set_screw": "M3"
+ },
+ "stl": "models/pulley_HTD3M_12T_bore5_w10.stl",
+ "stock": "в наличии",
+ "qty": null,
+ "source": "чертёж продавца",
+ "note": "стопорный винт M3",
+ "use": {}
+}

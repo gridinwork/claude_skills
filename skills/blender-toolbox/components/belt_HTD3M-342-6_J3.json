@@ -1,0 +1,16 @@
+{
+ "id": "belt_HTD3M-342-6_J3",
+ "category": "belt",
+ "name": "Ремень HTD3M 342 мм, ширина 6, J3",
+ "dims": {
+  "length": 342.0,
+  "width": 6.0,
+  "pitch": 3.0
+ },
+ "stl": "models/belt_HTD3M-342-6_J3.stl",
+ "stock": "не подтверждено",
+ "qty": null,
+ "source": "чертёж продавца",
+ "note": "",
+ "use": {}
+}

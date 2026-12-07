@@ -1,0 +1,21 @@
+{
+ "id": "screw_M3_std_10",
+ "category": "screw",
+ "name": "Винт M3×10 (прежние модели; шестигранное углубление DIN 912)",
+ "dims": {
+  "d": 3.0,
+  "thread_len": 10.0,
+  "total_len": 10.0,
+  "head": "socket",
+  "head_d": 4.5,
+  "head_h": 3.0
+ },
+ "stl": "models/screw_M3x10.stl",
+ "stock": "нет в наличии",
+ "qty": null,
+ "source": "стандарт",
+ "note": "НЕ из набора владельца: заменить на винт из набора (см. suggest_screw)",
+ "use": {
+  "hole": "cbore"
+ }
+}

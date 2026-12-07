@@ -1,0 +1,18 @@
+{
+ "id": "bearing_AXK3552_35x52x4",
+ "category": "bearing",
+ "name": "Подшипник AXK3552 35x52x4",
+ "dims": {
+  "od": 52.0,
+  "id": 35.0,
+  "width": 4.0
+ },
+ "stl": "models/bearing_AXK3552_35x52x4.stl",
+ "stock": "не подтверждено",
+ "qty": null,
+ "source": "стандарт",
+ "note": "",
+ "use": {
+  "seat": "bearing"
+ }
+}

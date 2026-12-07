@@ -1,0 +1,18 @@
+{
+ "id": "bearing_ball_693_3x8x4",
+ "category": "bearing",
+ "name": "Подшипник ball 693 3x8x4",
+ "dims": {
+  "od": 8.0,
+  "id": 3.0,
+  "width": 4.0
+ },
+ "stl": "models/bearing_ball_693_3x8x4.stl",
+ "stock": "в наличии",
+ "qty": null,
+ "source": "стандарт",
+ "note": "",
+ "use": {
+  "seat": "bearing"
+ }
+}

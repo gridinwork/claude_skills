@@ -1,0 +1,16 @@
+{
+ "id": "belt_HTD3M-201-6_J4",
+ "category": "belt",
+ "name": "Ремень HTD3M 201 мм, ширина 6, J4",
+ "dims": {
+  "length": 201.0,
+  "width": 6.0,
+  "pitch": 3.0
+ },
+ "stl": "models/belt_HTD3M-201-6_J4.stl",
+ "stock": "не подтверждено",
+ "qty": null,
+ "source": "чертёж продавца",
+ "note": "",
+ "use": {}
+}

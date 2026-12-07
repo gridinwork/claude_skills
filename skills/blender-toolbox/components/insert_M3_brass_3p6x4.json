@@ -1,0 +1,18 @@
+{
+ "id": "insert_M3_brass_3p6x4",
+ "category": "insert",
+ "name": "Латунная вставка M3 (heat-set), накатка Ø3,6×4",
+ "dims": {
+  "d_out": 3.6,
+  "length": 4.0,
+  "thread": "M3"
+ },
+ "stl": "models/insert_M3_brass_3p6x4.stl",
+ "stock": "в наличии",
+ "qty": null,
+ "source": "замер владельца",
+ "note": "отверстие под вставку Ø3,6, глубина 10 мм (ниже уходит выдавленный пластик); паяльником",
+ "use": {
+  "hole": "insert"
+ }
+}

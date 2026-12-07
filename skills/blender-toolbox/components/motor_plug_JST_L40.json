@@ -1,0 +1,16 @@
+{
+ "id": "motor_plug_JST_L40",
+ "category": "connector",
+ "name": "Штекер мотора JST-PH 4P (L40)",
+ "dims": {
+  "width": 14.6,
+  "depth": 18.2,
+  "length": 33.3
+ },
+ "stl": "models/motor_plug_JST_L40.stl",
+ "stock": "в наличии",
+ "qty": null,
+ "source": "оценка",
+ "note": "размеры оценочные по фото с линейкой",
+ "use": {}
+}

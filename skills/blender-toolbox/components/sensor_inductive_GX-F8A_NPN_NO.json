@@ -1,0 +1,16 @@
+{
+ "id": "sensor_inductive_GX-F8A_NPN_NO",
+ "category": "sensor",
+ "name": "Индуктивный GX-F8A NPN NO 23×8×7,4",
+ "dims": {
+  "l": 23.0,
+  "w": 8.0,
+  "h": 7.4
+ },
+ "stl": null,
+ "stock": "не подтверждено",
+ "qty": null,
+ "source": "чертёж продавца",
+ "note": "купить",
+ "use": {}
+}

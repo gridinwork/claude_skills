@@ -1,0 +1,16 @@
+{
+ "id": "grub_M4x6",
+ "category": "screw",
+ "name": "Установочный винт M4×6",
+ "dims": {
+  "d": 4.0,
+  "total_len": 6.0,
+  "head": "none"
+ },
+ "stl": "models/grub_M4x6.stl",
+ "stock": "нет в наличии",
+ "qty": null,
+ "source": "стандарт",
+ "note": "у владельца M4 нет",
+ "use": {}
+}

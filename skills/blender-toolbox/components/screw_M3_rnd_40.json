@@ -1,0 +1,20 @@
+{
+ "id": "screw_M3_rnd_40",
+ "category": "screw",
+ "name": "Винт M3 круглая головка, 40 мм (есть, но не используется)",
+ "dims": {
+  "d": 3.0,
+  "thread_len": 40,
+  "total_len": 42.0,
+  "head": "round",
+  "head_d": 6.0,
+  "head_h": 2.0,
+  "drive": "PH"
+ },
+ "stl": "models/screw_M3x40_rnd.stl",
+ "stock": "в наличии",
+ "qty": null,
+ "source": "замер владельца",
+ "note": "не используется в моделях",
+ "use": {}
+}

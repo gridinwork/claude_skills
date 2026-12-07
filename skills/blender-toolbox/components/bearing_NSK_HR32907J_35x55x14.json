@@ -1,0 +1,18 @@
+{
+ "id": "bearing_NSK_HR32907J_35x55x14",
+ "category": "bearing",
+ "name": "Подшипник NSK HR32907J 35x55x14",
+ "dims": {
+  "od": 55.0,
+  "id": 35.0,
+  "width": 14.0
+ },
+ "stl": "models/bearing_NSK_HR32907J_35x55x14.stl",
+ "stock": "в наличии",
+ "qty": null,
+ "source": "стандарт",
+ "note": "",
+ "use": {
+  "seat": "bearing"
+ }
+}

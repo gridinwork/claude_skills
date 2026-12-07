@@ -1,0 +1,21 @@
+{
+ "id": "screw_M5_std_25",
+ "category": "screw",
+ "name": "Винт M5×25 (прежние модели; шестигранное углубление DIN 912)",
+ "dims": {
+  "d": 5.0,
+  "thread_len": 25.0,
+  "total_len": 25.0,
+  "head": "socket",
+  "head_d": 7.5,
+  "head_h": 5.0
+ },
+ "stl": "models/screw_M5x25.stl",
+ "stock": "нет в наличии",
+ "qty": null,
+ "source": "стандарт",
+ "note": "НЕ из набора владельца: заменить на винт из набора (см. suggest_screw)",
+ "use": {
+  "hole": "cbore"
+ }
+}

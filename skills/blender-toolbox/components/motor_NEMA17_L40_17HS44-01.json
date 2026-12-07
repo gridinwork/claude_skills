@@ -1,0 +1,25 @@
+{
+ "id": "motor_NEMA17_L40_17HS44-01",
+ "category": "motor",
+ "name": "NEMA17 L40 (17HS44-01), J3-J5",
+ "dims": {
+  "body": 42.3,
+  "length": 40.0,
+  "chamfer": 3.0,
+  "pilot_d": 22.0,
+  "pilot_h": 2.0,
+  "shaft_d": 5.0,
+  "shaft_len": 24.0,
+  "holes": "4×M3 на 31×31",
+  "hole_depth": 4.5,
+  "mass_kg": 0.28
+ },
+ "stl": "models/motor_NEMA17_L40_17HS44-01.stl",
+ "stock": "в наличии",
+ "qty": null,
+ "source": "чертёж продавца",
+ "note": "разъём JST-PH 4P",
+ "use": {
+  "pocket": "motor"
+ }
+}

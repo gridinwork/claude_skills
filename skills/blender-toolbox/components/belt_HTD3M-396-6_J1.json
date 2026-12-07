@@ -1,0 +1,16 @@
+{
+ "id": "belt_HTD3M-396-6_J1",
+ "category": "belt",
+ "name": "Ремень HTD3M 396 мм, ширина 6, J1",
+ "dims": {
+  "length": 396.0,
+  "width": 6.0,
+  "pitch": 3.0
+ },
+ "stl": "models/belt_HTD3M-396-6_J1.stl",
+ "stock": "в наличии",
+ "qty": null,
+ "source": "чертёж продавца",
+ "note": "",
+ "use": {}
+}

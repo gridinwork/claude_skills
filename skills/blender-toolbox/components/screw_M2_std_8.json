@@ -1,0 +1,21 @@
+{
+ "id": "screw_M2_std_8",
+ "category": "screw",
+ "name": "Винт M2×8 (прежние модели; шестигранное углубление DIN 912)",
+ "dims": {
+  "d": 2.0,
+  "thread_len": 8.0,
+  "total_len": 8.0,
+  "head": "socket",
+  "head_d": 3.0,
+  "head_h": 2.0
+ },
+ "stl": "models/screw_M2x8.stl",
+ "stock": "нет в наличии",
+ "qty": null,
+ "source": "стандарт",
+ "note": "НЕ из набора владельца: заменить на винт из набора (см. suggest_screw)",
+ "use": {
+  "hole": "cbore"
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "id": "belt_HTD3M-246-6_J5",
+ "category": "belt",
+ "name": "Ремень HTD3M 246 мм, ширина 6, J5",
+ "dims": {
+  "length": 246.0,
+  "width": 6.0,
+  "pitch": 3.0
+ },
+ "stl": "models/belt_HTD3M-246-6_J5.stl",
+ "stock": "в наличии",
+ "qty": null,
+ "source": "чертёж продавца",
+ "note": "",
+ "use": {}
+}
