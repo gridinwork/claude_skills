@@ -1,0 +1,1040 @@
+[
+ {
+  "id": "J6_gearbox",
+  "model": "gearbox_CM36_19-2_and_13-7",
+  "part": "wrist",
+  "pos": [
+   30.0,
+   29.1,
+   42.9
+  ],
+  "z": [
+   0,
+   0,
+   1
+  ],
+  "kind": "gearbox",
+  "joint": "J6"
+ },
+ {
+  "id": "J6_motor",
+  "model": "motor_NEMA17_L23_17HS4023",
+  "part": "wrist",
+  "pos": [
+   30.0,
+   29.1,
+   42.9
+  ],
+  "z": [
+   0,
+   0,
+   1
+  ],
+  "kind": "motor",
+  "joint": "J6"
+ },
+ {
+  "id": "J6_coupler",
+  "model": "coupler_flange_D8",
+  "part": "Pneumatic_gripper_holder",
+  "pos": [
+   27.1,
+   27.1,
+   39.3
+  ],
+  "z": [
+   0,
+   0,
+   -1
+  ],
+  "kind": "coupler",
+  "joint": "J6"
+ },
+ {
+  "id": "J6_scr_g1",
+  "model": "screw_M3x8",
+  "part": "wrist",
+  "pos": [
+   39.9,
+   39.0,
+   78.1
+  ],
+  "z": [
+   0,
+   0,
+   1
+  ],
+  "kind": "screw",
+  "joint": "J6"
+ },
+ {
+  "id": "J6_scr_g2",
+  "model": "screw_M3x8",
+  "part": "wrist",
+  "pos": [
+   20.1,
+   39.0,
+   78.1
+  ],
+  "z": [
+   0,
+   0,
+   1
+  ],
+  "kind": "screw",
+  "joint": "J6"
+ },
+ {
+  "id": "J6_scr_g3",
+  "model": "screw_M3x8",
+  "part": "wrist",
+  "pos": [
+   20.1,
+   19.2,
+   78.1
+  ],
+  "z": [
+   0,
+   0,
+   1
+  ],
+  "kind": "screw",
+  "joint": "J6"
+ },
+ {
+  "id": "J6_scr_g4",
+  "model": "screw_M3x8",
+  "part": "wrist",
+  "pos": [
+   39.9,
+   19.2,
+   78.1
+  ],
+  "z": [
+   0,
+   0,
+   1
+  ],
+  "kind": "screw",
+  "joint": "J6"
+ },
+ {
+  "id": "J6_scr_c1",
+  "model": "screw_M4x10",
+  "part": "Pneumatic_gripper_holder",
+  "pos": [
+   15.1,
+   27.1,
+   27.3
+  ],
+  "z": [
+   0,
+   0,
+   -1
+  ],
+  "kind": "screw",
+  "joint": "J6"
+ },
+ {
+  "id": "J6_scr_c2",
+  "model": "screw_M4x10",
+  "part": "Pneumatic_gripper_holder",
+  "pos": [
+   27.1,
+   15.1,
+   27.3
+  ],
+  "z": [
+   0,
+   0,
+   -1
+  ],
+  "kind": "screw",
+  "joint": "J6"
+ },
+ {
+  "id": "J6_scr_c3",
+  "model": "screw_M4x10",
+  "part": "Pneumatic_gripper_holder",
+  "pos": [
+   27.1,
+   39.1,
+   27.3
+  ],
+  "z": [
+   0,
+   0,
+   -1
+  ],
+  "kind": "screw",
+  "joint": "J6"
+ },
+ {
+  "id": "J6_scr_c4",
+  "model": "screw_M4x10",
+  "part": "Pneumatic_gripper_holder",
+  "pos": [
+   39.1,
+   27.1,
+   27.3
+  ],
+  "z": [
+   0,
+   0,
+   -1
+  ],
+  "kind": "screw",
+  "joint": "J6"
+ },
+ {
+  "id": "J5_motor",
+  "model": "motor_NEMA17_L40_17HS44-01",
+  "part": "J5_part",
+  "pos": [
+   104.5,
+   42.9,
+   59.3
+  ],
+  "z": [
+   0,
+   0,
+   1
+  ],
+  "kind": "motor",
+  "joint": "J5"
+ },
+ {
+  "id": "J5_pulley12",
+  "model": "pulley_HTD3M_12T_bore5_w10",
+  "part": "J5_part",
+  "pos": [
+   104.5,
+   42.9,
+   69.5
+  ],
+  "z": [
+   0,
+   0,
+   1
+  ],
+  "kind": "pulley",
+  "joint": "J5"
+ },
+ {
+  "id": "J5_belt",
+  "model": "belt_HTD3M-246-6_J5",
+  "part": "J5_part",
+  "pos": [
+   104.5,
+   42.9,
+   72.75
+  ],
+  "z": [
+   0,
+   0,
+   1
+  ],
+  "x": [
+   -1.0,
+   -0.0001,
+   -0.0006
+  ],
+  "kind": "belt",
+  "joint": "J5"
+ },
+ {
+  "id": "J4_motor",
+  "model": "motor_NEMA17_L40_17HS44-01",
+  "part": "Elbow_part",
+  "pos": [
+   28.5,
+   21.0,
+   84.3
+  ],
+  "z": [
+   0,
+   0,
+   1
+  ],
+  "kind": "motor",
+  "joint": "J4"
+ },
+ {
+  "id": "J4_pulley12",
+  "model": "pulley_HTD3M_12T_bore5_w10",
+  "part": "Elbow_part",
+  "pos": [
+   28.5,
+   21.0,
+   94.7
+  ],
+  "z": [
+   0,
+   0,
+   1
+  ],
+  "kind": "pulley",
+  "joint": "J4"
+ },
+ {
+  "id": "J4_belt",
+  "model": "belt_HTD3M-201-6_J4",
+  "part": "Elbow_part",
+  "pos": [
+   28.5,
+   21.0,
+   97.95
+  ],
+  "z": [
+   0,
+   0,
+   1
+  ],
+  "x": [
+   0.0001,
+   1.0,
+   -0.0005
+  ],
+  "kind": "belt",
+  "joint": "J4"
+ },
+ {
+  "id": "J1_motor",
+  "model": "motor_NEMA17_L60_42BYGH60-401S",
+  "part": "J1_turret_rework_blocker",
+  "pos": [
+   152.6,
+   153.3,
+   59.3
+  ],
+  "z": [
+   0,
+   0,
+   1
+  ],
+  "kind": "motor",
+  "joint": "J1"
+ },
+ {
+  "id": "J1_pulley15",
+  "model": "pulley_HTD3M_15T_bore5_w10",
+  "part": "J1_turret_rework_blocker",
+  "pos": [
+   152.6,
+   153.3,
+   69.5
+  ],
+  "z": [
+   0,
+   0,
+   1
+  ],
+  "kind": "pulley",
+  "joint": "J1"
+ },
+ {
+  "id": "J1_belt",
+  "model": "belt_HTD3M-396-6_J1",
+  "part": "J1_turret_rework_blocker",
+  "pos": [
+   152.6,
+   153.3,
+   72.75
+  ],
+  "z": [
+   0,
+   0,
+   1
+  ],
+  "x": [
+   -32.5369,
+   -103.3199,
+   -0.0171
+  ],
+  "kind": "belt",
+  "joint": "J1"
+ },
+ {
+  "id": "J1_bearingA",
+  "model": "bearing_NSK_HR32907J_35x55x14",
+  "part": "main_base_blocker",
+  "pos": [
+   59,
+   50,
+   31.3
+  ],
+  "z": [
+   0,
+   0,
+   1
+  ],
+  "kind": "bearing",
+  "joint": "J1"
+ },
+ {
+  "id": "J1_bearingB",
+  "model": "bearing_NSK_HR32907J_35x55x14",
+  "part": "main_base_blocker",
+  "pos": [
+   59,
+   50,
+   57.3
+  ],
+  "z": [
+   0,
+   0,
+   1
+  ],
+  "kind": "bearing",
+  "joint": "J1"
+ },
+ {
+  "id": "J2_bearingA",
+  "model": "bearing_NSK_HR32907J_35x55x14",
+  "part": "J1_turret_rework_blocker",
+  "pos": [
+   96.6,
+   118.8,
+   36.0
+  ],
+  "z": [
+   0,
+   1,
+   0
+  ],
+  "kind": "bearing",
+  "joint": "J2"
+ },
+ {
+  "id": "J2_bearingB",
+  "model": "bearing_NSK_HR32907J_35x55x14",
+  "part": "J1_turret_rework_blocker",
+  "pos": [
+   96.6,
+   146.8,
+   36.0
+  ],
+  "z": [
+   0,
+   1,
+   0
+  ],
+  "kind": "bearing",
+  "joint": "J2"
+ },
+ {
+  "id": "J3_bearingA",
+  "model": "bearing_NSK_HR32906J_30x47x12",
+  "part": "Upper_arm",
+  "pos": [
+   51.9,
+   200.7,
+   0.3
+  ],
+  "z": [
+   0,
+   0,
+   1
+  ],
+  "kind": "bearing",
+  "joint": "J3"
+ },
+ {
+  "id": "J3_bearingB",
+  "model": "bearing_NSK_HR32906J_30x47x12",
+  "part": "Upper_arm",
+  "pos": [
+   51.9,
+   200.7,
+   15.3
+  ],
+  "z": [
+   0,
+   0,
+   1
+  ],
+  "kind": "bearing",
+  "joint": "J3"
+ },
+ {
+  "id": "J4_bearingA",
+  "model": "bearing_NSK_HR32906J_30x47x12",
+  "part": "Elbow_part",
+  "pos": [
+   28.5,
+   73.5,
+   48.3
+  ],
+  "z": [
+   0,
+   0,
+   1
+  ],
+  "kind": "bearing",
+  "joint": "J4"
+ },
+ {
+  "id": "J4_bearingB",
+  "model": "bearing_NSK_HR32906J_30x47x12",
+  "part": "Elbow_part",
+  "pos": [
+   28.5,
+   73.5,
+   78.3
+  ],
+  "z": [
+   0,
+   0,
+   1
+  ],
+  "kind": "bearing",
+  "joint": "J4"
+ },
+ {
+  "id": "J5_bearing",
+  "model": "bearing_NSK_HR32906J_30x47x12",
+  "part": "J5_part",
+  "pos": [
+   28.5,
+   42.9,
+   62.0
+  ],
+  "z": [
+   0,
+   0,
+   1
+  ],
+  "kind": "bearing",
+  "joint": "J5"
+ },
+ {
+  "id": "J2_gearbox",
+  "model": "gearbox_CM36_19-2_and_13-7",
+  "part": "J1_turret_motor_holder",
+  "pos": [
+   96.6,
+   -32.5,
+   29.0
+  ],
+  "z": [
+   0,
+   1,
+   0
+  ],
+  "kind": "gearbox",
+  "joint": "J2"
+ },
+ {
+  "id": "J2_motor",
+  "model": "motor_NEMA17_L60_42BYGH60-401S",
+  "part": "J1_turret_motor_holder",
+  "pos": [
+   96.6,
+   -32.5,
+   29.0
+  ],
+  "z": [
+   0,
+   1,
+   0
+  ],
+  "kind": "motor",
+  "joint": "J2"
+ },
+ {
+  "id": "J3_gearbox",
+  "model": "gearbox_CM36_19-2_and_13-7",
+  "part": "Upper_arm",
+  "pos": [
+   91.2,
+   95.0,
+   -20.5
+  ],
+  "z": [
+   0,
+   0,
+   1
+  ],
+  "kind": "gearbox",
+  "joint": "J3"
+ },
+ {
+  "id": "J3_motor",
+  "model": "motor_NEMA17_L40_17HS44-01",
+  "part": "Upper_arm",
+  "pos": [
+   91.2,
+   95.0,
+   -20.5
+  ],
+  "z": [
+   0,
+   0,
+   1
+  ],
+  "kind": "motor",
+  "joint": "J3"
+ },
+ {
+  "id": "J2_coupler",
+  "model": "coupler_flange_D8",
+  "part": "Upper_arm",
+  "pos": [
+   89.3,
+   24.6,
+   -12.0
+  ],
+  "z": [
+   0,
+   0,
+   1
+  ],
+  "kind": "coupler",
+  "joint": "J2"
+ },
+ {
+  "id": "J2_scr_c0",
+  "model": "screw_M4x16",
+  "part": "Upper_arm",
+  "pos": [
+   78.4,
+   19.6,
+   -5.0
+  ],
+  "z": [
+   0,
+   0,
+   -1
+  ],
+  "kind": "screw",
+  "joint": "J2"
+ },
+ {
+  "id": "J2_scr_c1",
+  "model": "screw_M4x16",
+  "part": "Upper_arm",
+  "pos": [
+   84.3,
+   35.5,
+   -5.0
+  ],
+  "z": [
+   0,
+   0,
+   -1
+  ],
+  "kind": "screw",
+  "joint": "J2"
+ },
+ {
+  "id": "J2_scr_c2",
+  "model": "screw_M4x16",
+  "part": "Upper_arm",
+  "pos": [
+   94.3,
+   13.7,
+   -5.0
+  ],
+  "z": [
+   0,
+   0,
+   -1
+  ],
+  "kind": "screw",
+  "joint": "J2"
+ },
+ {
+  "id": "J2_scr_c3",
+  "model": "screw_M4x16",
+  "part": "Upper_arm",
+  "pos": [
+   100.2,
+   29.6,
+   -5.0
+  ],
+  "z": [
+   0,
+   0,
+   -1
+  ],
+  "kind": "screw",
+  "joint": "J2"
+ },
+ {
+  "id": "J3_coupler",
+  "model": "coupler_flange_D8",
+  "part": "Upper_arm",
+  "pos": [
+   91.2,
+   95.0,
+   16.0
+  ],
+  "z": [
+   0,
+   0,
+   1
+  ],
+  "kind": "coupler",
+  "joint": "J3"
+ },
+ {
+  "id": "J3_scr_c0",
+  "model": "screw_M4x10",
+  "part": "Upper_arm",
+  "pos": [
+   102.89,
+   97.47,
+   23.0
+  ],
+  "z": [
+   0,
+   0,
+   -1
+  ],
+  "kind": "screw",
+  "joint": "J3"
+ },
+ {
+  "id": "J3_scr_c1",
+  "model": "screw_M4x10",
+  "part": "Upper_arm",
+  "pos": [
+   93.65,
+   83.23,
+   23.0
+  ],
+  "z": [
+   0,
+   0,
+   -1
+  ],
+  "kind": "screw",
+  "joint": "J3"
+ },
+ {
+  "id": "J3_scr_c2",
+  "model": "screw_M4x10",
+  "part": "Upper_arm",
+  "pos": [
+   88.66,
+   106.71,
+   23.0
+  ],
+  "z": [
+   0,
+   0,
+   -1
+  ],
+  "kind": "screw",
+  "joint": "J3"
+ },
+ {
+  "id": "J3_scr_c3",
+  "model": "screw_M4x10",
+  "part": "Upper_arm",
+  "pos": [
+   79.42,
+   92.47,
+   23.0
+  ],
+  "z": [
+   0,
+   0,
+   -1
+  ],
+  "kind": "screw",
+  "joint": "J3"
+ },
+ {
+  "id": "J3_belt",
+  "model": "belt_HTD3M-342-6_J3",
+  "part": "Upper_arm",
+  "pos": [
+   51.9,
+   200.72,
+   32.0
+  ],
+  "z": [
+   -0.0001,
+   0.0,
+   1.0
+  ],
+  "x": [
+   0.348,
+   -0.9375,
+   0.0
+  ],
+  "kind": "belt",
+  "joint": "J3"
+ },
+ {
+  "id": "J2_scr_s0",
+  "model": "screw_M4x50",
+  "part": "J2_shaft",
+  "pos": [
+   5.5,
+   41.3,
+   17.5
+  ],
+  "z": [
+   0,
+   1,
+   0
+  ],
+  "kind": "screw",
+  "joint": "J2"
+ },
+ {
+  "id": "J2_scr_s1",
+  "model": "screw_M4x50",
+  "part": "J2_shaft",
+  "pos": [
+   17.5,
+   41.3,
+   5.5
+  ],
+  "z": [
+   0,
+   1,
+   0
+  ],
+  "kind": "screw",
+  "joint": "J2"
+ },
+ {
+  "id": "J2_scr_s2",
+  "model": "screw_M4x50",
+  "part": "J2_shaft",
+  "pos": [
+   17.5,
+   41.3,
+   29.5
+  ],
+  "z": [
+   0,
+   1,
+   0
+  ],
+  "kind": "screw",
+  "joint": "J2"
+ },
+ {
+  "id": "J2_scr_s3",
+  "model": "screw_M4x50",
+  "part": "J2_shaft",
+  "pos": [
+   29.5,
+   41.3,
+   17.5
+  ],
+  "z": [
+   0,
+   1,
+   0
+  ],
+  "kind": "screw",
+  "joint": "J2"
+ },
+ {
+  "id": "sw_J5",
+  "model": "sensor_limit_switch_ZW12-3",
+  "part": "J5_part",
+  "pos": [
+   96.05,
+   12.75,
+   18.3
+  ],
+  "z": [
+   0.0,
+   0.0,
+   -1.0
+  ],
+  "x": [
+   0.2903,
+   -0.9569,
+   0.0
+  ],
+  "kind": "sensor",
+  "joint": "J5"
+ },
+ {
+  "id": "sw_J5_scr0",
+  "model": "screw_M2x10",
+  "part": "J5_part",
+  "pos": [
+   94.7,
+   17.2,
+   11.9
+  ],
+  "z": [
+   0.0,
+   0.0,
+   -1.0
+  ],
+  "kind": "screw",
+  "joint": "J5"
+ },
+ {
+  "id": "sw_J5_scr1",
+  "model": "screw_M2x10",
+  "part": "J5_part",
+  "pos": [
+   97.4,
+   8.3,
+   11.9
+  ],
+  "z": [
+   0.0,
+   0.0,
+   -1.0
+  ],
+  "kind": "screw",
+  "joint": "J5"
+ },
+ {
+  "id": "sw_J2",
+  "model": "sensor_limit_switch_ZW12-3",
+  "part": "J1_turret_rework_blocker",
+  "pos": [
+   143.05,
+   93.3,
+   64.1
+  ],
+  "z": [
+   0.0,
+   -1.0,
+   0.0
+  ],
+  "x": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "kind": "sensor",
+  "joint": "J2"
+ },
+ {
+  "id": "sw_J2_scr0",
+  "model": "screw_M2x10",
+  "part": "J1_turret_rework_blocker",
+  "pos": [
+   138.4,
+   86.9,
+   64.1
+  ],
+  "z": [
+   0.0,
+   -1.0,
+   0.0
+  ],
+  "kind": "screw",
+  "joint": "J2"
+ },
+ {
+  "id": "sw_J2_scr1",
+  "model": "screw_M2x10",
+  "part": "J1_turret_rework_blocker",
+  "pos": [
+   147.7,
+   86.9,
+   64.1
+  ],
+  "z": [
+   0.0,
+   -1.0,
+   0.0
+  ],
+  "kind": "screw",
+  "joint": "J2"
+ },
+ {
+  "id": "sw_J3",
+  "model": "sensor_limit_switch_ZW12-3",
+  "part": "Upper_arm",
+  "pos": [
+   90.25,
+   148.8,
+   0.3
+  ],
+  "z": [
+   0.0,
+   0.0,
+   -1.0
+  ],
+  "x": [
+   0.0974,
+   0.9952,
+   0.0
+  ],
+  "kind": "sensor",
+  "joint": "J3"
+ },
+ {
+  "id": "sw_J3_scr0",
+  "model": "screw_M2x10",
+  "part": "Upper_arm",
+  "pos": [
+   89.8,
+   144.2,
+   -6.1
+  ],
+  "z": [
+   0.0,
+   0.0,
+   -1.0
+  ],
+  "kind": "screw",
+  "joint": "J3"
+ },
+ {
+  "id": "sw_J3_scr1",
+  "model": "screw_M2x10",
+  "part": "Upper_arm",
+  "pos": [
+   90.7,
+   153.4,
+   -6.1
+  ],
+  "z": [
+   0.0,
+   0.0,
+   -1.0
+  ],
+  "kind": "screw",
+  "joint": "J3"
+ },
+ {
+  "id": "sens_J1_M5",
+  "model": "sensor_inductive_M5_NPN_NO",
+  "part": "main_base_blocker",
+  "pos": [
+   41.0,
+   18.8,
+   66.3
+  ],
+  "z": [
+   0,
+   0,
+   1
+  ],
+  "kind": "sensor",
+  "joint": "J1"
+ },
+ {
+  "id": "sens_D4",
+  "model": "sensor_inductive_D4x30_NPN_NO",
+  "part": "J5_part",
+  "pos": [
+   128.3,
+   42.9,
+   67.0
+  ],
+  "z": [
+   1,
+   0,
+   0
+  ],
+  "kind": "sensor",
+  "joint": "J4"
+ }
+]

@@ -1,0 +1,1336 @@
+{
+ "version": 1,
+ "owner_rule": "Крепёж: только M3 (потай 6/8/10,5/15 и круглая головка 12/20/25/35), вставки M3 Ø3,6×4, гайки M3; M2/M4/M5 нет.",
+ "rules": {
+  "through_hole": "d + 2*fit('slide') + 0.1   (обычный профиль: M3 -> 3,4)",
+  "csk": "зенковка 90°: Ø головки + 0,3, проход как through_hole",
+  "cbore": "цековка: Ø головки + 0,4, глубина = высота головки + 0,2; проход as through_hole",
+  "insert": "Ø вставки (правило владельца: Ø3,6, глубина 10 мм при вставке длиной 4); профиль меняет Ø на ±0,1",
+  "nut_pocket": "шестигранник: 'под ключ' + 2*fit('slide'); глубина = толщина + 0,3",
+  "bearing_seat": "Ø = наружный + 2*fit('press'); глубина = ширина + 0,2",
+  "motor_pocket": "сторона = корпус + 2*fit('motor') (обычный: 43,3 мм)"
+ },
+ "items": {
+  "screw_M3_csk_6": {
+   "id": "screw_M3_csk_6",
+   "category": "screw",
+   "name": "Винт M3 потай 90°, резьба 6 мм",
+   "dims": {
+    "d": 3.0,
+    "thread_len": 6,
+    "total_len": 7.5,
+    "head": "csk90",
+    "head_d": 6.0,
+    "head_h": 1.5,
+    "drive": "PH"
+   },
+   "stl": "G:/GEC/PAROL/3D/CAD/STL/hardware/screw_M3x6_csk.stl",
+   "stock": "в наличии",
+   "qty": null,
+   "source": "замер владельца",
+   "note": "потайная головка заподлицо",
+   "use": {
+    "hole": "csk"
+   }
+  },
+  "screw_M3_csk_8": {
+   "id": "screw_M3_csk_8",
+   "category": "screw",
+   "name": "Винт M3 потай 90°, резьба 8 мм",
+   "dims": {
+    "d": 3.0,
+    "thread_len": 8,
+    "total_len": 9.5,
+    "head": "csk90",
+    "head_d": 6.0,
+    "head_h": 1.5,
+    "drive": "PH"
+   },
+   "stl": "G:/GEC/PAROL/3D/CAD/STL/hardware/screw_M3x8_csk.stl",
+   "stock": "в наличии",
+   "qty": null,
+   "source": "замер владельца",
+   "note": "потайная головка заподлицо",
+   "use": {
+    "hole": "csk"
+   }
+  },
+  "screw_M3_csk_10.5": {
+   "id": "screw_M3_csk_10.5",
+   "category": "screw",
+   "name": "Винт M3 потай 90°, резьба 10.5 мм",
+   "dims": {
+    "d": 3.0,
+    "thread_len": 10.5,
+    "total_len": 12.0,
+    "head": "csk90",
+    "head_d": 6.0,
+    "head_h": 1.5,
+    "drive": "PH"
+   },
+   "stl": "G:/GEC/PAROL/3D/CAD/STL/hardware/screw_M3x10_csk.stl",
+   "stock": "в наличии",
+   "qty": null,
+   "source": "замер владельца",
+   "note": "потайная головка заподлицо",
+   "use": {
+    "hole": "csk"
+   }
+  },
+  "screw_M3_csk_15": {
+   "id": "screw_M3_csk_15",
+   "category": "screw",
+   "name": "Винт M3 потай 90°, резьба 15 мм",
+   "dims": {
+    "d": 3.0,
+    "thread_len": 15,
+    "total_len": 16.5,
+    "head": "csk90",
+    "head_d": 6.0,
+    "head_h": 1.5,
+    "drive": "PH"
+   },
+   "stl": "G:/GEC/PAROL/3D/CAD/STL/hardware/screw_M3x15_csk.stl",
+   "stock": "в наличии",
+   "qty": null,
+   "source": "замер владельца",
+   "note": "потайная головка заподлицо",
+   "use": {
+    "hole": "csk"
+   }
+  },
+  "screw_M3_rnd_12": {
+   "id": "screw_M3_rnd_12",
+   "category": "screw",
+   "name": "Винт M3 круглая головка, длина 12 мм",
+   "dims": {
+    "d": 3.0,
+    "thread_len": 12,
+    "total_len": 14.0,
+    "head": "round",
+    "head_d": 6.0,
+    "head_h": 2.0,
+    "drive": "PH"
+   },
+   "stl": "G:/GEC/PAROL/3D/CAD/STL/hardware/screw_M3x12_rnd.stl",
+   "stock": "в наличии",
+   "qty": null,
+   "source": "замер владельца",
+   "note": "",
+   "use": {
+    "hole": "cbore"
+   }
+  },
+  "screw_M3_rnd_20": {
+   "id": "screw_M3_rnd_20",
+   "category": "screw",
+   "name": "Винт M3 круглая головка, длина 20 мм",
+   "dims": {
+    "d": 3.0,
+    "thread_len": 20,
+    "total_len": 22.0,
+    "head": "round",
+    "head_d": 6.0,
+    "head_h": 2.0,
+    "drive": "PH"
+   },
+   "stl": "G:/GEC/PAROL/3D/CAD/STL/hardware/screw_M3x20_rnd.stl",
+   "stock": "в наличии",
+   "qty": null,
+   "source": "замер владельца",
+   "note": "",
+   "use": {
+    "hole": "cbore"
+   }
+  },
+  "screw_M3_rnd_25": {
+   "id": "screw_M3_rnd_25",
+   "category": "screw",
+   "name": "Винт M3 круглая головка, длина 25 мм",
+   "dims": {
+    "d": 3.0,
+    "thread_len": 25,
+    "total_len": 27.0,
+    "head": "round",
+    "head_d": 6.0,
+    "head_h": 2.0,
+    "drive": "PH"
+   },
+   "stl": "G:/GEC/PAROL/3D/CAD/STL/hardware/screw_M3x25_rnd.stl",
+   "stock": "в наличии",
+   "qty": null,
+   "source": "замер владельца",
+   "note": "",
+   "use": {
+    "hole": "cbore"
+   }
+  },
+  "screw_M3_rnd_35": {
+   "id": "screw_M3_rnd_35",
+   "category": "screw",
+   "name": "Винт M3 круглая головка, длина 35 мм",
+   "dims": {
+    "d": 3.0,
+    "thread_len": 35,
+    "total_len": 37.0,
+    "head": "round",
+    "head_d": 6.0,
+    "head_h": 2.0,
+    "drive": "PH"
+   },
+   "stl": "G:/GEC/PAROL/3D/CAD/STL/hardware/screw_M3x35_rnd.stl",
+   "stock": "в наличии",
+   "qty": null,
+   "source": "замер владельца",
+   "note": "",
+   "use": {
+    "hole": "cbore"
+   }
+  },
+  "screw_M3_rnd_40": {
+   "id": "screw_M3_rnd_40",
+   "category": "screw",
+   "name": "Винт M3 круглая головка, 40 мм (есть, но не используется)",
+   "dims": {
+    "d": 3.0,
+    "thread_len": 40,
+    "total_len": 42.0,
+    "head": "round",
+    "head_d": 6.0,
+    "head_h": 2.0,
+    "drive": "PH"
+   },
+   "stl": "G:/GEC/PAROL/3D/CAD/STL/hardware/screw_M3x40_rnd.stl",
+   "stock": "в наличии",
+   "qty": null,
+   "source": "замер владельца",
+   "note": "не используется в моделях",
+   "use": {}
+  },
+  "insert_M3_brass_3p6x4": {
+   "id": "insert_M3_brass_3p6x4",
+   "category": "insert",
+   "name": "Латунная вставка M3 (heat-set), накатка Ø3,6×4",
+   "dims": {
+    "d_out": 3.6,
+    "length": 4.0,
+    "thread": "M3"
+   },
+   "stl": "G:/GEC/PAROL/3D/CAD/STL/hardware/insert_M3_brass_3p6x4.stl",
+   "stock": "в наличии",
+   "qty": null,
+   "source": "замер владельца",
+   "note": "отверстие под вставку Ø3,6, глубина 10 мм (ниже уходит выдавленный пластик); паяльником",
+   "use": {
+    "hole": "insert"
+   }
+  },
+  "nut_M3_hex": {
+   "id": "nut_M3_hex",
+   "category": "nut",
+   "name": "Гайка M3 шестигранная, 5,5 под ключ, толщина 2,4",
+   "dims": {
+    "thread": "M3",
+    "af": 5.5,
+    "thickness": 2.4
+   },
+   "stl": "G:/GEC/PAROL/3D/CAD/STL/hardware/nut_M3_hex.stl",
+   "stock": "в наличии",
+   "qty": null,
+   "source": "стандарт",
+   "note": "для карманов/впаивания в пластик",
+   "use": {
+    "hole": "nut_pocket"
+   }
+  },
+  "grub_M3x4": {
+   "id": "grub_M3x4",
+   "category": "screw",
+   "name": "Установочный винт M3×4",
+   "dims": {
+    "d": 3.0,
+    "total_len": 4.0,
+    "head": "none"
+   },
+   "stl": "G:/GEC/PAROL/3D/CAD/STL/hardware/grub_M3x4.stl",
+   "stock": "не подтверждено",
+   "qty": null,
+   "source": "стандарт",
+   "note": "стопор шкивов и муфт",
+   "use": {
+    "hole": "insert"
+   }
+  },
+  "grub_M4x6": {
+   "id": "grub_M4x6",
+   "category": "screw",
+   "name": "Установочный винт M4×6",
+   "dims": {
+    "d": 4.0,
+    "total_len": 6.0,
+    "head": "none"
+   },
+   "stl": "G:/GEC/PAROL/3D/CAD/STL/hardware/grub_M4x6.stl",
+   "stock": "нет в наличии",
+   "qty": null,
+   "source": "стандарт",
+   "note": "у владельца M4 нет",
+   "use": {}
+  },
+  "screw_M2_std_10": {
+   "id": "screw_M2_std_10",
+   "category": "screw",
+   "name": "Винт M2×10 (прежние модели; шестигранное углубление DIN 912)",
+   "dims": {
+    "d": 2.0,
+    "thread_len": 10.0,
+    "total_len": 10.0,
+    "head": "socket",
+    "head_d": 3.0,
+    "head_h": 2.0
+   },
+   "stl": "G:/GEC/PAROL/3D/CAD/STL/hardware/screw_M2x10.stl",
+   "stock": "нет в наличии",
+   "qty": null,
+   "source": "стандарт",
+   "note": "НЕ из набора владельца: заменить на винт из набора (см. suggest_screw)",
+   "use": {
+    "hole": "cbore"
+   }
+  },
+  "screw_M2_std_12": {
+   "id": "screw_M2_std_12",
+   "category": "screw",
+   "name": "Винт M2×12 (прежние модели; шестигранное углубление DIN 912)",
+   "dims": {
+    "d": 2.0,
+    "thread_len": 12.0,
+    "total_len": 12.0,
+    "head": "socket",
+    "head_d": 3.0,
+    "head_h": 2.0
+   },
+   "stl": "G:/GEC/PAROL/3D/CAD/STL/hardware/screw_M2x12.stl",
+   "stock": "нет в наличии",
+   "qty": null,
+   "source": "стандарт",
+   "note": "НЕ из набора владельца: заменить на винт из набора (см. suggest_screw)",
+   "use": {
+    "hole": "cbore"
+   }
+  },
+  "screw_M2_std_4": {
+   "id": "screw_M2_std_4",
+   "category": "screw",
+   "name": "Винт M2×4 (прежние модели; шестигранное углубление DIN 912)",
+   "dims": {
+    "d": 2.0,
+    "thread_len": 4.0,
+    "total_len": 4.0,
+    "head": "socket",
+    "head_d": 3.0,
+    "head_h": 2.0
+   },
+   "stl": "G:/GEC/PAROL/3D/CAD/STL/hardware/screw_M2x4.stl",
+   "stock": "нет в наличии",
+   "qty": null,
+   "source": "стандарт",
+   "note": "НЕ из набора владельца: заменить на винт из набора (см. suggest_screw)",
+   "use": {
+    "hole": "cbore"
+   }
+  },
+  "screw_M2_std_5": {
+   "id": "screw_M2_std_5",
+   "category": "screw",
+   "name": "Винт M2×5 (прежние модели; шестигранное углубление DIN 912)",
+   "dims": {
+    "d": 2.0,
+    "thread_len": 5.0,
+    "total_len": 5.0,
+    "head": "socket",
+    "head_d": 3.0,
+    "head_h": 2.0
+   },
+   "stl": "G:/GEC/PAROL/3D/CAD/STL/hardware/screw_M2x5.stl",
+   "stock": "нет в наличии",
+   "qty": null,
+   "source": "стандарт",
+   "note": "НЕ из набора владельца: заменить на винт из набора (см. suggest_screw)",
+   "use": {
+    "hole": "cbore"
+   }
+  },
+  "screw_M2_std_6": {
+   "id": "screw_M2_std_6",
+   "category": "screw",
+   "name": "Винт M2×6 (прежние модели; шестигранное углубление DIN 912)",
+   "dims": {
+    "d": 2.0,
+    "thread_len": 6.0,
+    "total_len": 6.0,
+    "head": "socket",
+    "head_d": 3.0,
+    "head_h": 2.0
+   },
+   "stl": "G:/GEC/PAROL/3D/CAD/STL/hardware/screw_M2x6.stl",
+   "stock": "нет в наличии",
+   "qty": null,
+   "source": "стандарт",
+   "note": "НЕ из набора владельца: заменить на винт из набора (см. suggest_screw)",
+   "use": {
+    "hole": "cbore"
+   }
+  },
+  "screw_M2_std_8": {
+   "id": "screw_M2_std_8",
+   "category": "screw",
+   "name": "Винт M2×8 (прежние модели; шестигранное углубление DIN 912)",
+   "dims": {
+    "d": 2.0,
+    "thread_len": 8.0,
+    "total_len": 8.0,
+    "head": "socket",
+    "head_d": 3.0,
+    "head_h": 2.0
+   },
+   "stl": "G:/GEC/PAROL/3D/CAD/STL/hardware/screw_M2x8.stl",
+   "stock": "нет в наличии",
+   "qty": null,
+   "source": "стандарт",
+   "note": "НЕ из набора владельца: заменить на винт из набора (см. suggest_screw)",
+   "use": {
+    "hole": "cbore"
+   }
+  },
+  "screw_M3_std_10": {
+   "id": "screw_M3_std_10",
+   "category": "screw",
+   "name": "Винт M3×10 (прежние модели; шестигранное углубление DIN 912)",
+   "dims": {
+    "d": 3.0,
+    "thread_len": 10.0,
+    "total_len": 10.0,
+    "head": "socket",
+    "head_d": 4.5,
+    "head_h": 3.0
+   },
+   "stl": "G:/GEC/PAROL/3D/CAD/STL/hardware/screw_M3x10.stl",
+   "stock": "нет в наличии",
+   "qty": null,
+   "source": "стандарт",
+   "note": "НЕ из набора владельца: заменить на винт из набора (см. suggest_screw)",
+   "use": {
+    "hole": "cbore"
+   }
+  },
+  "screw_M3_std_12": {
+   "id": "screw_M3_std_12",
+   "category": "screw",
+   "name": "Винт M3×12 (прежние модели; шестигранное углубление DIN 912)",
+   "dims": {
+    "d": 3.0,
+    "thread_len": 12.0,
+    "total_len": 12.0,
+    "head": "socket",
+    "head_d": 4.5,
+    "head_h": 3.0
+   },
+   "stl": "G:/GEC/PAROL/3D/CAD/STL/hardware/screw_M3x12.stl",
+   "stock": "нет в наличии",
+   "qty": null,
+   "source": "стандарт",
+   "note": "НЕ из набора владельца: заменить на винт из набора (см. suggest_screw)",
+   "use": {
+    "hole": "cbore"
+   }
+  },
+  "screw_M3_std_14": {
+   "id": "screw_M3_std_14",
+   "category": "screw",
+   "name": "Винт M3×14 (прежние модели; шестигранное углубление DIN 912)",
+   "dims": {
+    "d": 3.0,
+    "thread_len": 14.0,
+    "total_len": 14.0,
+    "head": "socket",
+    "head_d": 4.5,
+    "head_h": 3.0
+   },
+   "stl": "G:/GEC/PAROL/3D/CAD/STL/hardware/screw_M3x14.stl",
+   "stock": "нет в наличии",
+   "qty": null,
+   "source": "стандарт",
+   "note": "НЕ из набора владельца: заменить на винт из набора (см. suggest_screw)",
+   "use": {
+    "hole": "cbore"
+   }
+  },
+  "screw_M3_std_16": {
+   "id": "screw_M3_std_16",
+   "category": "screw",
+   "name": "Винт M3×16 (прежние модели; шестигранное углубление DIN 912)",
+   "dims": {
+    "d": 3.0,
+    "thread_len": 16.0,
+    "total_len": 16.0,
+    "head": "socket",
+    "head_d": 4.5,
+    "head_h": 3.0
+   },
+   "stl": "G:/GEC/PAROL/3D/CAD/STL/hardware/screw_M3x16.stl",
+   "stock": "нет в наличии",
+   "qty": null,
+   "source": "стандарт",
+   "note": "НЕ из набора владельца: заменить на винт из набора (см. suggest_screw)",
+   "use": {
+    "hole": "cbore"
+   }
+  },
+  "screw_M3_std_20": {
+   "id": "screw_M3_std_20",
+   "category": "screw",
+   "name": "Винт M3×20 (прежние модели; шестигранное углубление DIN 912)",
+   "dims": {
+    "d": 3.0,
+    "thread_len": 20.0,
+    "total_len": 20.0,
+    "head": "socket",
+    "head_d": 4.5,
+    "head_h": 3.0
+   },
+   "stl": "G:/GEC/PAROL/3D/CAD/STL/hardware/screw_M3x20.stl",
+   "stock": "нет в наличии",
+   "qty": null,
+   "source": "стандарт",
+   "note": "НЕ из набора владельца: заменить на винт из набора (см. suggest_screw)",
+   "use": {
+    "hole": "cbore"
+   }
+  },
+  "screw_M3_std_25": {
+   "id": "screw_M3_std_25",
+   "category": "screw",
+   "name": "Винт M3×25 (прежние модели; шестигранное углубление DIN 912)",
+   "dims": {
+    "d": 3.0,
+    "thread_len": 25.0,
+    "total_len": 25.0,
+    "head": "socket",
+    "head_d": 4.5,
+    "head_h": 3.0
+   },
+   "stl": "G:/GEC/PAROL/3D/CAD/STL/hardware/screw_M3x25.stl",
+   "stock": "нет в наличии",
+   "qty": null,
+   "source": "стандарт",
+   "note": "НЕ из набора владельца: заменить на винт из набора (см. suggest_screw)",
+   "use": {
+    "hole": "cbore"
+   }
+  },
+  "screw_M3_std_30": {
+   "id": "screw_M3_std_30",
+   "category": "screw",
+   "name": "Винт M3×30 (прежние модели; шестигранное углубление DIN 912)",
+   "dims": {
+    "d": 3.0,
+    "thread_len": 30.0,
+    "total_len": 30.0,
+    "head": "socket",
+    "head_d": 4.5,
+    "head_h": 3.0
+   },
+   "stl": "G:/GEC/PAROL/3D/CAD/STL/hardware/screw_M3x30.stl",
+   "stock": "нет в наличии",
+   "qty": null,
+   "source": "стандарт",
+   "note": "НЕ из набора владельца: заменить на винт из набора (см. suggest_screw)",
+   "use": {
+    "hole": "cbore"
+   }
+  },
+  "screw_M3_std_35": {
+   "id": "screw_M3_std_35",
+   "category": "screw",
+   "name": "Винт M3×35 (прежние модели; шестигранное углубление DIN 912)",
+   "dims": {
+    "d": 3.0,
+    "thread_len": 35.0,
+    "total_len": 35.0,
+    "head": "socket",
+    "head_d": 4.5,
+    "head_h": 3.0
+   },
+   "stl": "G:/GEC/PAROL/3D/CAD/STL/hardware/screw_M3x35.stl",
+   "stock": "нет в наличии",
+   "qty": null,
+   "source": "стандарт",
+   "note": "НЕ из набора владельца: заменить на винт из набора (см. suggest_screw)",
+   "use": {
+    "hole": "cbore"
+   }
+  },
+  "screw_M3_std_40": {
+   "id": "screw_M3_std_40",
+   "category": "screw",
+   "name": "Винт M3×40 (прежние модели; шестигранное углубление DIN 912)",
+   "dims": {
+    "d": 3.0,
+    "thread_len": 40.0,
+    "total_len": 40.0,
+    "head": "socket",
+    "head_d": 4.5,
+    "head_h": 3.0
+   },
+   "stl": "G:/GEC/PAROL/3D/CAD/STL/hardware/screw_M3x40.stl",
+   "stock": "нет в наличии",
+   "qty": null,
+   "source": "стандарт",
+   "note": "НЕ из набора владельца: заменить на винт из набора (см. suggest_screw)",
+   "use": {
+    "hole": "cbore"
+   }
+  },
+  "screw_M3_std_6": {
+   "id": "screw_M3_std_6",
+   "category": "screw",
+   "name": "Винт M3×6 (прежние модели; шестигранное углубление DIN 912)",
+   "dims": {
+    "d": 3.0,
+    "thread_len": 6.0,
+    "total_len": 6.0,
+    "head": "socket",
+    "head_d": 4.5,
+    "head_h": 3.0
+   },
+   "stl": "G:/GEC/PAROL/3D/CAD/STL/hardware/screw_M3x6.stl",
+   "stock": "нет в наличии",
+   "qty": null,
+   "source": "стандарт",
+   "note": "НЕ из набора владельца: заменить на винт из набора (см. suggest_screw)",
+   "use": {
+    "hole": "cbore"
+   }
+  },
+  "screw_M3_std_8": {
+   "id": "screw_M3_std_8",
+   "category": "screw",
+   "name": "Винт M3×8 (прежние модели; шестигранное углубление DIN 912)",
+   "dims": {
+    "d": 3.0,
+    "thread_len": 8.0,
+    "total_len": 8.0,
+    "head": "socket",
+    "head_d": 4.5,
+    "head_h": 3.0
+   },
+   "stl": "G:/GEC/PAROL/3D/CAD/STL/hardware/screw_M3x8.stl",
+   "stock": "нет в наличии",
+   "qty": null,
+   "source": "стандарт",
+   "note": "НЕ из набора владельца: заменить на винт из набора (см. suggest_screw)",
+   "use": {
+    "hole": "cbore"
+   }
+  },
+  "screw_M4_std_10": {
+   "id": "screw_M4_std_10",
+   "category": "screw",
+   "name": "Винт M4×10 (прежние модели; шестигранное углубление DIN 912)",
+   "dims": {
+    "d": 4.0,
+    "thread_len": 10.0,
+    "total_len": 10.0,
+    "head": "socket",
+    "head_d": 6.0,
+    "head_h": 4.0
+   },
+   "stl": "G:/GEC/PAROL/3D/CAD/STL/hardware/screw_M4x10.stl",
+   "stock": "нет в наличии",
+   "qty": null,
+   "source": "стандарт",
+   "note": "НЕ из набора владельца: заменить на винт из набора (см. suggest_screw)",
+   "use": {
+    "hole": "cbore"
+   }
+  },
+  "screw_M4_std_12": {
+   "id": "screw_M4_std_12",
+   "category": "screw",
+   "name": "Винт M4×12 (прежние модели; шестигранное углубление DIN 912)",
+   "dims": {
+    "d": 4.0,
+    "thread_len": 12.0,
+    "total_len": 12.0,
+    "head": "socket",
+    "head_d": 6.0,
+    "head_h": 4.0
+   },
+   "stl": "G:/GEC/PAROL/3D/CAD/STL/hardware/screw_M4x12.stl",
+   "stock": "нет в наличии",
+   "qty": null,
+   "source": "стандарт",
+   "note": "НЕ из набора владельца: заменить на винт из набора (см. suggest_screw)",
+   "use": {
+    "hole": "cbore"
+   }
+  },
+  "screw_M4_std_14": {
+   "id": "screw_M4_std_14",
+   "category": "screw",
+   "name": "Винт M4×14 (прежние модели; шестигранное углубление DIN 912)",
+   "dims": {
+    "d": 4.0,
+    "thread_len": 14.0,
+    "total_len": 14.0,
+    "head": "socket",
+    "head_d": 6.0,
+    "head_h": 4.0
+   },
+   "stl": "G:/GEC/PAROL/3D/CAD/STL/hardware/screw_M4x14.stl",
+   "stock": "нет в наличии",
+   "qty": null,
+   "source": "стандарт",
+   "note": "НЕ из набора владельца: заменить на винт из набора (см. suggest_screw)",
+   "use": {
+    "hole": "cbore"
+   }
+  },
+  "screw_M4_std_16": {
+   "id": "screw_M4_std_16",
+   "category": "screw",
+   "name": "Винт M4×16 (прежние модели; шестигранное углубление DIN 912)",
+   "dims": {
+    "d": 4.0,
+    "thread_len": 16.0,
+    "total_len": 16.0,
+    "head": "socket",
+    "head_d": 6.0,
+    "head_h": 4.0
+   },
+   "stl": "G:/GEC/PAROL/3D/CAD/STL/hardware/screw_M4x16.stl",
+   "stock": "нет в наличии",
+   "qty": null,
+   "source": "стандарт",
+   "note": "НЕ из набора владельца: заменить на винт из набора (см. suggest_screw)",
+   "use": {
+    "hole": "cbore"
+   }
+  },
+  "screw_M4_std_20": {
+   "id": "screw_M4_std_20",
+   "category": "screw",
+   "name": "Винт M4×20 (прежние модели; шестигранное углубление DIN 912)",
+   "dims": {
+    "d": 4.0,
+    "thread_len": 20.0,
+    "total_len": 20.0,
+    "head": "socket",
+    "head_d": 6.0,
+    "head_h": 4.0
+   },
+   "stl": "G:/GEC/PAROL/3D/CAD/STL/hardware/screw_M4x20.stl",
+   "stock": "нет в наличии",
+   "qty": null,
+   "source": "стандарт",
+   "note": "НЕ из набора владельца: заменить на винт из набора (см. suggest_screw)",
+   "use": {
+    "hole": "cbore"
+   }
+  },
+  "screw_M4_std_25": {
+   "id": "screw_M4_std_25",
+   "category": "screw",
+   "name": "Винт M4×25 (прежние модели; шестигранное углубление DIN 912)",
+   "dims": {
+    "d": 4.0,
+    "thread_len": 25.0,
+    "total_len": 25.0,
+    "head": "socket",
+    "head_d": 6.0,
+    "head_h": 4.0
+   },
+   "stl": "G:/GEC/PAROL/3D/CAD/STL/hardware/screw_M4x25.stl",
+   "stock": "нет в наличии",
+   "qty": null,
+   "source": "стандарт",
+   "note": "НЕ из набора владельца: заменить на винт из набора (см. suggest_screw)",
+   "use": {
+    "hole": "cbore"
+   }
+  },
+  "screw_M4_std_30": {
+   "id": "screw_M4_std_30",
+   "category": "screw",
+   "name": "Винт M4×30 (прежние модели; шестигранное углубление DIN 912)",
+   "dims": {
+    "d": 4.0,
+    "thread_len": 30.0,
+    "total_len": 30.0,
+    "head": "socket",
+    "head_d": 6.0,
+    "head_h": 4.0
+   },
+   "stl": "G:/GEC/PAROL/3D/CAD/STL/hardware/screw_M4x30.stl",
+   "stock": "нет в наличии",
+   "qty": null,
+   "source": "стандарт",
+   "note": "НЕ из набора владельца: заменить на винт из набора (см. suggest_screw)",
+   "use": {
+    "hole": "cbore"
+   }
+  },
+  "screw_M4_std_35": {
+   "id": "screw_M4_std_35",
+   "category": "screw",
+   "name": "Винт M4×35 (прежние модели; шестигранное углубление DIN 912)",
+   "dims": {
+    "d": 4.0,
+    "thread_len": 35.0,
+    "total_len": 35.0,
+    "head": "socket",
+    "head_d": 6.0,
+    "head_h": 4.0
+   },
+   "stl": "G:/GEC/PAROL/3D/CAD/STL/hardware/screw_M4x35.stl",
+   "stock": "нет в наличии",
+   "qty": null,
+   "source": "стандарт",
+   "note": "НЕ из набора владельца: заменить на винт из набора (см. suggest_screw)",
+   "use": {
+    "hole": "cbore"
+   }
+  },
+  "screw_M4_std_40": {
+   "id": "screw_M4_std_40",
+   "category": "screw",
+   "name": "Винт M4×40 (прежние модели; шестигранное углубление DIN 912)",
+   "dims": {
+    "d": 4.0,
+    "thread_len": 40.0,
+    "total_len": 40.0,
+    "head": "socket",
+    "head_d": 6.0,
+    "head_h": 4.0
+   },
+   "stl": "G:/GEC/PAROL/3D/CAD/STL/hardware/screw_M4x40.stl",
+   "stock": "нет в наличии",
+   "qty": null,
+   "source": "стандарт",
+   "note": "НЕ из набора владельца: заменить на винт из набора (см. suggest_screw)",
+   "use": {
+    "hole": "cbore"
+   }
+  },
+  "screw_M4_std_50": {
+   "id": "screw_M4_std_50",
+   "category": "screw",
+   "name": "Винт M4×50 (прежние модели; шестигранное углубление DIN 912)",
+   "dims": {
+    "d": 4.0,
+    "thread_len": 50.0,
+    "total_len": 50.0,
+    "head": "socket",
+    "head_d": 6.0,
+    "head_h": 4.0
+   },
+   "stl": "G:/GEC/PAROL/3D/CAD/STL/hardware/screw_M4x50.stl",
+   "stock": "нет в наличии",
+   "qty": null,
+   "source": "стандарт",
+   "note": "НЕ из набора владельца: заменить на винт из набора (см. suggest_screw)",
+   "use": {
+    "hole": "cbore"
+   }
+  },
+  "screw_M4_std_8": {
+   "id": "screw_M4_std_8",
+   "category": "screw",
+   "name": "Винт M4×8 (прежние модели; шестигранное углубление DIN 912)",
+   "dims": {
+    "d": 4.0,
+    "thread_len": 8.0,
+    "total_len": 8.0,
+    "head": "socket",
+    "head_d": 6.0,
+    "head_h": 4.0
+   },
+   "stl": "G:/GEC/PAROL/3D/CAD/STL/hardware/screw_M4x8.stl",
+   "stock": "нет в наличии",
+   "qty": null,
+   "source": "стандарт",
+   "note": "НЕ из набора владельца: заменить на винт из набора (см. suggest_screw)",
+   "use": {
+    "hole": "cbore"
+   }
+  },
+  "screw_M5_std_12": {
+   "id": "screw_M5_std_12",
+   "category": "screw",
+   "name": "Винт M5×12 (прежние модели; шестигранное углубление DIN 912)",
+   "dims": {
+    "d": 5.0,
+    "thread_len": 12.0,
+    "total_len": 12.0,
+    "head": "socket",
+    "head_d": 7.5,
+    "head_h": 5.0
+   },
+   "stl": "G:/GEC/PAROL/3D/CAD/STL/hardware/screw_M5x12.stl",
+   "stock": "нет в наличии",
+   "qty": null,
+   "source": "стандарт",
+   "note": "НЕ из набора владельца: заменить на винт из набора (см. suggest_screw)",
+   "use": {
+    "hole": "cbore"
+   }
+  },
+  "screw_M5_std_16": {
+   "id": "screw_M5_std_16",
+   "category": "screw",
+   "name": "Винт M5×16 (прежние модели; шестигранное углубление DIN 912)",
+   "dims": {
+    "d": 5.0,
+    "thread_len": 16.0,
+    "total_len": 16.0,
+    "head": "socket",
+    "head_d": 7.5,
+    "head_h": 5.0
+   },
+   "stl": "G:/GEC/PAROL/3D/CAD/STL/hardware/screw_M5x16.stl",
+   "stock": "нет в наличии",
+   "qty": null,
+   "source": "стандарт",
+   "note": "НЕ из набора владельца: заменить на винт из набора (см. suggest_screw)",
+   "use": {
+    "hole": "cbore"
+   }
+  },
+  "screw_M5_std_20": {
+   "id": "screw_M5_std_20",
+   "category": "screw",
+   "name": "Винт M5×20 (прежние модели; шестигранное углубление DIN 912)",
+   "dims": {
+    "d": 5.0,
+    "thread_len": 20.0,
+    "total_len": 20.0,
+    "head": "socket",
+    "head_d": 7.5,
+    "head_h": 5.0
+   },
+   "stl": "G:/GEC/PAROL/3D/CAD/STL/hardware/screw_M5x20.stl",
+   "stock": "нет в наличии",
+   "qty": null,
+   "source": "стандарт",
+   "note": "НЕ из набора владельца: заменить на винт из набора (см. suggest_screw)",
+   "use": {
+    "hole": "cbore"
+   }
+  },
+  "screw_M5_std_25": {
+   "id": "screw_M5_std_25",
+   "category": "screw",
+   "name": "Винт M5×25 (прежние модели; шестигранное углубление DIN 912)",
+   "dims": {
+    "d": 5.0,
+    "thread_len": 25.0,
+    "total_len": 25.0,
+    "head": "socket",
+    "head_d": 7.5,
+    "head_h": 5.0
+   },
+   "stl": "G:/GEC/PAROL/3D/CAD/STL/hardware/screw_M5x25.stl",
+   "stock": "нет в наличии",
+   "qty": null,
+   "source": "стандарт",
+   "note": "НЕ из набора владельца: заменить на винт из набора (см. suggest_screw)",
+   "use": {
+    "hole": "cbore"
+   }
+  },
+  "motor_NEMA17_L23_17HS4023": {
+   "id": "motor_NEMA17_L23_17HS4023",
+   "category": "motor",
+   "name": "NEMA17 L23 (17HS4023), J6",
+   "dims": {
+    "body": 42.3,
+    "length": 23.0,
+    "chamfer": 3.0,
+    "pilot_d": 22.0,
+    "pilot_h": 2.0,
+    "shaft_d": 5.0,
+    "shaft_len": 24.0,
+    "holes": "4×M3 на 31×31",
+    "hole_depth": 4.5,
+    "mass_kg": 0.2
+   },
+   "stl": "G:/GEC/PAROL/3D/CAD/STL/hardware/motor_NEMA17_L23_17HS4023.stl",
+   "stock": "в наличии",
+   "qty": null,
+   "source": "чертёж продавца",
+   "note": "разъём JST-PH 4P сзади сбоку; размеры гнезда оценочные",
+   "use": {
+    "pocket": "motor"
+   }
+  },
+  "motor_NEMA17_L40_17HS44-01": {
+   "id": "motor_NEMA17_L40_17HS44-01",
+   "category": "motor",
+   "name": "NEMA17 L40 (17HS44-01), J3-J5",
+   "dims": {
+    "body": 42.3,
+    "length": 40.0,
+    "chamfer": 3.0,
+    "pilot_d": 22.0,
+    "pilot_h": 2.0,
+    "shaft_d": 5.0,
+    "shaft_len": 24.0,
+    "holes": "4×M3 на 31×31",
+    "hole_depth": 4.5,
+    "mass_kg": 0.28
+   },
+   "stl": "G:/GEC/PAROL/3D/CAD/STL/hardware/motor_NEMA17_L40_17HS44-01.stl",
+   "stock": "в наличии",
+   "qty": null,
+   "source": "чертёж продавца",
+   "note": "разъём JST-PH 4P",
+   "use": {
+    "pocket": "motor"
+   }
+  },
+  "motor_NEMA17_L60_42BYGH60-401S": {
+   "id": "motor_NEMA17_L60_42BYGH60-401S",
+   "category": "motor",
+   "name": "NEMA17 L60 (42BYGH60-401S), J1/J2",
+   "dims": {
+    "body": 42.3,
+    "length": 60.0,
+    "chamfer": 3.0,
+    "pilot_d": 22.0,
+    "pilot_h": 2.0,
+    "shaft_d": 5.0,
+    "shaft_len": 24.0,
+    "holes": "4×M3 на 31×31",
+    "hole_depth": 4.5,
+    "mass_kg": 0.45
+   },
+   "stl": "G:/GEC/PAROL/3D/CAD/STL/hardware/motor_NEMA17_L60_42BYGH60-401S.stl",
+   "stock": "не подтверждено",
+   "qty": null,
+   "source": "чертёж продавца",
+   "note": "по списку закупки: 2 шт. нужно купить",
+   "use": {
+    "pocket": "motor"
+   }
+  },
+  "gearbox_CM36_19-2_and_13-7": {
+   "id": "gearbox_CM36_19-2_and_13-7",
+   "category": "gearbox",
+   "name": "Редуктор CM36 19,2:1 / 13,7:1",
+   "dims": {
+    "flange": 41.9,
+    "flange_thk": 3.9,
+    "ring_d": 35.9,
+    "boss_d": 21.8,
+    "shaft_d": 7.9,
+    "out_holes": "4×M3 на 20×20 (замер владельца)",
+    "body_d": 36.0,
+    "mass_kg": 0.25
+   },
+   "stl": "G:/GEC/PAROL/3D/CAD/STL/hardware/gearbox_CM36_19-2_and_13-7.stl",
+   "stock": "в наличии",
+   "qty": null,
+   "source": "замер владельца",
+   "note": "2 шт. 19,2:1 (J2, J3); для J6 вероятно 13,7:1",
+   "use": {
+    "pocket": "gearbox"
+   }
+  },
+  "coupler_flange_D8": {
+   "id": "coupler_flange_D8",
+   "category": "coupler",
+   "name": "Муфта фланцевая Ø8",
+   "dims": {
+    "flange_d": 32.0,
+    "flange_t": 3.0,
+    "hub_d": 16.0,
+    "hub_h": 10.0,
+    "bore": 8.0,
+    "note": "замер владельца; в модели прежние значения"
+   },
+   "stl": "G:/GEC/PAROL/3D/CAD/STL/hardware/coupler_flange_D8.stl",
+   "stock": "в наличии",
+   "qty": null,
+   "source": "замер владельца",
+   "note": "реальные размеры владелец обещал уточнить фото",
+   "use": {
+    "pocket": "coupler"
+   }
+  },
+  "pulley_HTD3M_12T_bore5_w10": {
+   "id": "pulley_HTD3M_12T_bore5_w10",
+   "category": "pulley",
+   "name": "Шкив HTD3M 12T, отверстие Ø5, ремень до 10 мм",
+   "dims": {
+    "teeth": 12,
+    "bore": 5.0,
+    "belt_w": 10.0,
+    "pitch": 3.0,
+    "set_screw": "M3"
+   },
+   "stl": "G:/GEC/PAROL/3D/CAD/STL/hardware/pulley_HTD3M_12T_bore5_w10.stl",
+   "stock": "в наличии",
+   "qty": null,
+   "source": "чертёж продавца",
+   "note": "стопорный винт M3",
+   "use": {}
+  },
+  "pulley_HTD3M_15T_bore5_w10": {
+   "id": "pulley_HTD3M_15T_bore5_w10",
+   "category": "pulley",
+   "name": "Шкив HTD3M 15T, отверстие Ø5, ремень до 10 мм",
+   "dims": {
+    "teeth": 15,
+    "bore": 5.0,
+    "belt_w": 10.0,
+    "pitch": 3.0,
+    "set_screw": "M3"
+   },
+   "stl": "G:/GEC/PAROL/3D/CAD/STL/hardware/pulley_HTD3M_15T_bore5_w10.stl",
+   "stock": "в наличии",
+   "qty": null,
+   "source": "чертёж продавца",
+   "note": "стопорный винт M3",
+   "use": {}
+  },
+  "belt_HTD3M-396-6_J1": {
+   "id": "belt_HTD3M-396-6_J1",
+   "category": "belt",
+   "name": "Ремень HTD3M 396 мм, ширина 6, J1",
+   "dims": {
+    "length": 396.0,
+    "width": 6.0,
+    "pitch": 3.0
+   },
+   "stl": "G:/GEC/PAROL/3D/CAD/STL/hardware/belt_HTD3M-396-6_J1.stl",
+   "stock": "в наличии",
+   "qty": null,
+   "source": "чертёж продавца",
+   "note": "",
+   "use": {}
+  },
+  "belt_HTD3M-342-6_J3": {
+   "id": "belt_HTD3M-342-6_J3",
+   "category": "belt",
+   "name": "Ремень HTD3M 342 мм, ширина 6, J3",
+   "dims": {
+    "length": 342.0,
+    "width": 6.0,
+    "pitch": 3.0
+   },
+   "stl": "G:/GEC/PAROL/3D/CAD/STL/hardware/belt_HTD3M-342-6_J3.stl",
+   "stock": "не подтверждено",
+   "qty": null,
+   "source": "чертёж продавца",
+   "note": "",
+   "use": {}
+  },
+  "belt_HTD3M-201-6_J4": {
+   "id": "belt_HTD3M-201-6_J4",
+   "category": "belt",
+   "name": "Ремень HTD3M 201 мм, ширина 6, J4",
+   "dims": {
+    "length": 201.0,
+    "width": 6.0,
+    "pitch": 3.0
+   },
+   "stl": "G:/GEC/PAROL/3D/CAD/STL/hardware/belt_HTD3M-201-6_J4.stl",
+   "stock": "не подтверждено",
+   "qty": null,
+   "source": "чертёж продавца",
+   "note": "",
+   "use": {}
+  },
+  "belt_HTD3M-246-6_J5": {
+   "id": "belt_HTD3M-246-6_J5",
+   "category": "belt",
+   "name": "Ремень HTD3M 246 мм, ширина 6, J5",
+   "dims": {
+    "length": 246.0,
+    "width": 6.0,
+    "pitch": 3.0
+   },
+   "stl": "G:/GEC/PAROL/3D/CAD/STL/hardware/belt_HTD3M-246-6_J5.stl",
+   "stock": "в наличии",
+   "qty": null,
+   "source": "чертёж продавца",
+   "note": "",
+   "use": {}
+  },
+  "bearing_NSK_HR32906J_30x47x12": {
+   "id": "bearing_NSK_HR32906J_30x47x12",
+   "category": "bearing",
+   "name": "Подшипник NSK HR32906J 30x47x12",
+   "dims": {
+    "od": 47.0,
+    "id": 30.0,
+    "width": 12.0
+   },
+   "stl": "G:/GEC/PAROL/3D/CAD/STL/hardware/bearing_NSK_HR32906J_30x47x12.stl",
+   "stock": "в наличии",
+   "qty": null,
+   "source": "стандарт",
+   "note": "",
+   "use": {
+    "seat": "bearing"
+   }
+  },
+  "bearing_NSK_HR32907J_35x55x14": {
+   "id": "bearing_NSK_HR32907J_35x55x14",
+   "category": "bearing",
+   "name": "Подшипник NSK HR32907J 35x55x14",
+   "dims": {
+    "od": 55.0,
+    "id": 35.0,
+    "width": 14.0
+   },
+   "stl": "G:/GEC/PAROL/3D/CAD/STL/hardware/bearing_NSK_HR32907J_35x55x14.stl",
+   "stock": "в наличии",
+   "qty": null,
+   "source": "стандарт",
+   "note": "",
+   "use": {
+    "seat": "bearing"
+   }
+  },
+  "bearing_AXK3552_35x52x4": {
+   "id": "bearing_AXK3552_35x52x4",
+   "category": "bearing",
+   "name": "Подшипник AXK3552 35x52x4",
+   "dims": {
+    "od": 52.0,
+    "id": 35.0,
+    "width": 4.0
+   },
+   "stl": "G:/GEC/PAROL/3D/CAD/STL/hardware/bearing_AXK3552_35x52x4.stl",
+   "stock": "не подтверждено",
+   "qty": null,
+   "source": "стандарт",
+   "note": "",
+   "use": {
+    "seat": "bearing"
+   }
+  },
+  "bearing_ball_693_3x8x4": {
+   "id": "bearing_ball_693_3x8x4",
+   "category": "bearing",
+   "name": "Подшипник ball 693 3x8x4",
+   "dims": {
+    "od": 8.0,
+    "id": 3.0,
+    "width": 4.0
+   },
+   "stl": "G:/GEC/PAROL/3D/CAD/STL/hardware/bearing_ball_693_3x8x4.stl",
+   "stock": "в наличии",
+   "qty": null,
+   "source": "стандарт",
+   "note": "",
+   "use": {
+    "seat": "bearing"
+   }
+  },
+  "bearing_ball_623_3x10x4": {
+   "id": "bearing_ball_623_3x10x4",
+   "category": "bearing",
+   "name": "Подшипник ball 623 3x10x4",
+   "dims": {
+    "od": 10.0,
+    "id": 3.0,
+    "width": 4.0
+   },
+   "stl": "G:/GEC/PAROL/3D/CAD/STL/hardware/bearing_ball_623_3x10x4.stl",
+   "stock": "не подтверждено",
+   "qty": null,
+   "source": "стандарт",
+   "note": "",
+   "use": {
+    "seat": "bearing"
+   }
+  },
+  "sensor_limit_switch_ZW12-3": {
+   "id": "sensor_limit_switch_ZW12-3",
+   "category": "sensor",
+   "name": "Концевик ZW12-3 (J2/J3/J5)",
+   "dims": {},
+   "stl": null,
+   "stock": "в наличии",
+   "qty": null,
+   "source": "оценка",
+   "note": "механический",
+   "use": {}
+  },
+  "sensor_inductive_GX-F8A_NPN_NO": {
+   "id": "sensor_inductive_GX-F8A_NPN_NO",
+   "category": "sensor",
+   "name": "Индуктивный GX-F8A NPN NO 23×8×7,4",
+   "dims": {
+    "l": 23.0,
+    "w": 8.0,
+    "h": 7.4
+   },
+   "stl": null,
+   "stock": "не подтверждено",
+   "qty": null,
+   "source": "чертёж продавца",
+   "note": "купить",
+   "use": {}
+  },
+  "motor_plug_JST_L40": {
+   "id": "motor_plug_JST_L40",
+   "category": "connector",
+   "name": "Штекер мотора JST-PH 4P (L40)",
+   "dims": {
+    "width": 14.6,
+    "depth": 18.2,
+    "length": 33.3
+   },
+   "stl": "G:/GEC/PAROL/3D/CAD/STL/hardware/motor_plug_JST_L40.stl",
+   "stock": "в наличии",
+   "qty": null,
+   "source": "оценка",
+   "note": "размеры оценочные по фото с линейкой",
+   "use": {}
+  },
+  "servo_MG90S": {
+   "id": "servo_MG90S",
+   "category": "servo",
+   "name": "Серво MG90S с обратной связью",
+   "dims": {
+    "w": 22.8,
+    "tab_w": 32.5
+   },
+   "stl": "G:/GEC/PAROL/3D/CAD/STL/hardware/ee_servo_MG90_feedback.stl",
+   "stock": "в наличии",
+   "qty": null,
+   "source": "оценка",
+   "note": "захват",
+   "use": {}
+  },
+  "magnet_10x4": {
+   "id": "magnet_10x4",
+   "category": "other",
+   "name": "Магнит Ø10×4 (ТИ-64)",
+   "dims": {
+    "d": 10.0,
+    "h": 4.0
+   },
+   "stl": null,
+   "stock": "не подтверждено",
+   "qty": null,
+   "source": "оценка",
+   "note": "",
+   "use": {}
+  }
+ }
+}
