@@ -1,0 +1,71 @@
+[
+ {
+  "num": "01",
+  "name": "ПЕРЕД_И_ЗАД",
+  "printer": "A1",
+  "cat": "1_ЧЕТЫРЁХЦВЕТНЫЕ_A1",
+  "mat": "PLA, цветной и прозрачный",
+  "code": 0,
+  "time": "1h 52m 30s",
+  "sec": 6750,
+  "grams": [
+   28.35,
+   0.63,
+   0.65,
+   4.89
+  ],
+  "changes": 27,
+  "support": 0,
+  "layers": 23
+ },
+ {
+  "num": "02",
+  "name": "БОКА_И_КРЫШКА",
+  "printer": "A1",
+  "cat": "1_ЧЕТЫРЁХЦВЕТНЫЕ_A1",
+  "mat": "PLA",
+  "code": 0,
+  "time": "2h 42m 12s",
+  "sec": 9732,
+  "grams": [
+   68.82,
+   1.49,
+   1.37
+  ],
+  "changes": 5,
+  "support": 0,
+  "layers": 23
+ },
+ {
+  "num": "03",
+  "name": "ОСНОВАНИЕ",
+  "printer": "A1",
+  "cat": "2_СЕРЫЙ_PLA",
+  "mat": "PLA",
+  "code": 0,
+  "time": "1h 48m 47s",
+  "sec": 6527,
+  "grams": [
+   38.42
+  ],
+  "changes": 0,
+  "support": 0,
+  "layers": 81
+ },
+ {
+  "num": "04",
+  "name": "КРЕПЁЖ",
+  "printer": "A1M",
+  "cat": "2_СЕРЫЙ_PLA",
+  "mat": "PLA",
+  "code": 0,
+  "time": "2h 0m 11s",
+  "sec": 7211,
+  "grams": [
+   26.91
+  ],
+  "changes": 0,
+  "support": 0,
+  "layers": 50
+ }
+]
