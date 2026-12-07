@@ -10,7 +10,6 @@ description: Bambu Studio: проверка 3MF из командной стро
 "C:\Program Files\Bambu Studio\bambu-studio.exe" --slice 0 --outputdir <папка> order.3mf
 ```
 В `result.json` должны быть: `error_string: Success.`, `layer_height 0.16`, `sparse_infill_density 60`, в `filaments` — два id (по одному на каждый цвет), `filament_change_times > 0`.
-Пример (заказ №13, «FENIX», белый текст на чёрной рамке): филамент 1 — 2,1 г (текст), филамент 2 — 22,1 г (рамка), 3 смены цвета, 250 × 150,5 × 5 мм.
 Рамка шириной ~250 мм влезает в стол A1 (256) впритык; если «One of the plate is empty or has no object fully inside it» — модель вышла за стол или файл не распознан как проект Bambu.
 
 # ЧАСТЬ 3. Поиск 3D-моделей в интернете
